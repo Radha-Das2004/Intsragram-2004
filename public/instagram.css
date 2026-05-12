@@ -1,0 +1,108 @@
+img{
+    height: 200px;
+    width: 200px;
+}
+  
+*{
+    background-color: black;
+}
+.container{
+    display: flex;
+  justify-content: center; /* Box ko left-right se center karta hai */
+  align-items: center;
+  flex-direction: column; /* Box ke andar content ko vertically stack karta hai */
+}
+
+.profile2{
+    display: flex;
+    gap: 22px;
+    justify-content: space-evenly;
+    padding: 14px;
+    margin: 32px;
+}
+
+.profile-pic{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 15px 5px yellow;
+}
+
+.profile-name{
+    font-size: 45px;
+    font-weight: bold;
+    font-style: italic;
+    color: white;
+}
+
+.following{
+    font-size: 20px;
+    font-style: italic;
+    color: rgb(247, 255, 104);
+}
+
+.buttons{
+  display: flex;
+  gap: 15px; /* Buttons ke beech ka space */
+  padding: 20px;
+}
+
+button {
+  flex: 1; /* Dono buttons ko barabar width dega */
+  padding: 12px;
+  border-radius: 8px; /* Corners ko gol (round) karega */
+  border: none;
+  color: black;
+  background-color: white; /* Button ka background color */
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.follow:hover{
+    background-color: #5b89d8; /* Hover effect for Follow button */
+}
+
+.message:hover{
+    background-color: #5b89d8; /* Hover effect for Message button */
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Ye line post ko 3 barabar columns me divide kar degi */
+  gap: 2px; /* Post ke beech ka space */
+  max-width: 900px; /* Container ko ek size dekar center karne ke liye */
+  margin: 0 auto;
+  box-shadow: 0 0 15px 5px rgb(57, 96, 103);
+}
+
+.post{
+   width: 280px;
+    height: 370px;
+    display: inline-block;
+    position: relative;
+}
+
+.post-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* border-radius: 10px; */
+}
+
+.post-info {
+  position: absolute;
+  inset: 0; /* Ye top, bottom, left, right sab automatically cover kar lega */
+  background: rgba(0, 0, 0, 0.6); /* Dark shade */
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0; /* Shuru me hide */
+  transition: 0.3s;
+}
+
+/* 3. Hover par dikhane ke liye */
+.post:hover .post-info {
+  opacity: 1;
+}

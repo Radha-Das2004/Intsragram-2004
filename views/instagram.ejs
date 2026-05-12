@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Profile</title>
+    <link rel="stylesheet" href="/instagram.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="profile">
+            <div class="profile2">
+                 <span>
+                <img class="profile-pic" src="<%= data.profilePicture %>" alt="Profile Picture">
+                </span>
+                <span>
+                    <h1 class="profile-name"><%= data.name %></h1>
+                    <p class="profile-stats"> 
+                            <span class="following">Followers: <%= data.followers %>  &nbsp;&nbsp;&nbsp;
+                            Following: <%= data.following %> </span>
+                    </p>
+                </span>
+            </div>
+            <div class="buttons">
+                <button class="follow">Follow</button>
+                <button class="message">Message</button>
+            </div>
+        </div>
+        <div class="posts">
+            <% for(let post of data.posts){ %>
+                <div class="post">
+                            <img class="post-image" src="<%= post.image %>" alt="Instagram Post">
+                            <div class="post-info">
+                                ❤️ <%= post.likes %> &nbsp;&nbsp; 💬 <%= post.comments %>
+                            </div>
+                </div>
+            <% } %>
+
+        </div>
+    </div>
+</body>
+</html>

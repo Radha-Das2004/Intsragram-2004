@@ -1,0 +1,200 @@
+{
+    "Radhavalbh": {
+    "name": "Radhavalbh",
+    "followers": 265,
+    "following": 254,
+    "profilePicture": "/Radhavalbh/radha.jpg",
+    "posts": [
+      {
+        "image": "/Radhavalbh/radhav3.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/Radhavalbh/radhav2.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/Radhavalbh/radhav4.png",
+        "likes": 105,
+        "comments": 200
+      },
+      {
+        "image": "/Radhavalbh/radhav3.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/Radhavalbh/radhav2.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/Radhavalbh/radhav4.png",
+        "likes": 105,
+        "comments": 200
+      },
+      {
+        "image": "/Radhavalbh/radhav3.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/Radhavalbh/radhav2.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/Radhavalbh/radhav4.png",
+        "likes": 105,
+        "comments": 200
+      }
+    ]
+  },
+
+  "Radharaman": {
+    "name": "Radharaman",
+    "followers": 265,
+    "following": 254,
+    "profilePicture": "/Radharaman/radhar1.png",
+    "posts": [
+      {
+        "image": "/Radharaman/radhar2.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/Radharaman/radhar3.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/Radharaman/radhar4.png",
+        "likes": 105,
+        "comments": 200
+      },
+      {
+        "image": "/Radharaman/radhar2.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/Radharaman/radhar3.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/Radharaman/radhar4.png",
+        "likes": 105,
+        "comments": 200
+      },
+      {
+        "image": "/Radharaman/radhar2.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/Radharaman/radhar3.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/Radharaman/radhar4.png",
+        "likes": 105,
+        "comments": 200
+      }
+    ]
+  },
+  "krishna": {
+    "name": "krishna_das",
+    "followers": 265,
+    "following": 254,
+    "profilePicture": "/krishna/krishna1.png",
+    "posts": [
+      {
+        "image": "/krishna/krishna2.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/krishna/krishna3.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/krishna/krishna4.png",
+        "likes": 105,
+        "comments": 200
+      },
+      {
+        "image": "/krishna/krishna2.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/krishna/krishna3.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/krishna/krishna4.png",
+        "likes": 105,
+        "comments": 200
+      }
+    ]
+  },
+  "Sandesh": {
+    "name": "Sandesh_King_2004",
+    "followers": 265,
+    "following": 254,
+    "profilePicture": "/Sandesh/sandesh1.png",
+    "posts": [
+      {
+        "image": "/Sandesh/sandesh2.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/Sandesh/sandesh3.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/Sandesh/sandesh4.png",
+        "likes": 105,
+        "comments": 200
+      },
+      {
+        "image": "/Sandesh/sandesh2.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/Sandesh/sandesh3.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/Sandesh/sandesh4.png",
+        "likes": 105,
+        "comments": 200
+      },
+      {
+        "image": "/Sandesh/sandesh2.png",
+        "likes": 20,
+        "comments": 17
+      },
+      {
+        "image": "/Sandesh/sandesh3.png",
+        "likes": 312,
+        "comments": 19
+      },
+      {
+        "image": "/Sandesh/sandesh4.png",
+        "likes": 105,
+        "comments": 200
+      }
+    ]
+  }
+}
